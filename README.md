@@ -1,61 +1,39 @@
-
 # Geospatial Analysis with R
 
-### Spatial data science, geostatistics and environmental modelling
+A lightweight, responsive educational website for **GitHub Pages**. Nine learning modules covering GIS principles, `terra` / `sf`, projections, WMS, vectors, rasters, Sentinel-2, spatial models, and case studies.
 
-## Course overview
+## Publish with GitHub Pages
 
-This graduate-level course provides a methodological and practical framework for geospatial data analysis using R, with applications in soil science, environmental sciences and geosciences.
+1. Create a **public** GitHub repository called `geospatial-analysis-with-r`.
+2. Upload **all files and folders** in this project to the repository root (or push with Git).
+3. Open repository **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select branch `main`, folder `/ (root)`, and save.
+6. When publishing completes, visit `https://YOUR-USERNAME.github.io/geospatial-analysis-with-r/`.
 
-The course combines spatial data processing, geostatistical modelling, remote sensing and reproducible scientific workflows.
+No build tools or server required. Open `index.html` locally to preview.
 
-## Course author
+## Structure
 
-**Garry Dorleon, PhD**
+- `index.html`: homepage and curriculum
+- `lessons/`: nine standalone HTML lessons
+- `scripts/`: downloadable R examples
+- `assets/style.css`: website styling
 
-Lecturer in Soil Science and Modelling  
-Institut Agro Rennes-Angers · UMR SAS  
-France
+## R dependencies
 
-## Course curriculum
+Install at least `terra` and optionally `sf` for vector workflows:
 
-| Module | Topic |
-|---|---|
-| 01 | Introduction to GIS and R |
-| 02 | Working with spatial data |
-| 03 | Coordinate reference systems |
-| 04 | Web map services |
-| 05 | Vector geoprocessing |
-| 06 | Raster analysis and terrain modelling |
-| 07 | Multispectral remote sensing |
-| 08 | Geostatistics and soil mapping |
-| 09 | Environmental case study: cropping suitability |
+```r
+install.packages(c("terra", "sf"))
+```
 
-## Learning objectives
+The illustrative scripts are starter exercises, **not exact transcriptions** of the supplied PDFs, and not all have been executed on your local R installation. Advanced analyses are introductory outlines, not fully implemented statistical pipelines.
 
-- Process and analyse vector and raster datasets.
-- Develop reproducible spatial workflows using R.
-- Apply spatial interpolation and geostatistical methods.
-- Analyse satellite imagery and terrain characteristics.
-- Assess spatial prediction uncertainty.
-- Interpret spatial information for environmental applications.
+## Source materials and attribution
 
-## Access to teaching materials
+The curriculum is informed by seven supplied course handouts on geospatial data analysis with R and two reference PDFs by Robert J. Hijmans. Their full text and figures have **not** been reproduced. Before republishing course PDFs or reference books, check authorship, copyright, and reuse permissions. Relevant external resources: [Spatial Data Analysis with R](https://rspatial.org/), [Geocomputation with R](https://r.geocompx.org/), [terra](https://rspatial.github.io/terra/).
 
-This repository provides a public overview of the course.
+## Customization
 
-Detailed lectures, R scripts, practical exercises, datasets and solutions are reserved for students and authorised participants.
-
-For academic collaboration or teaching-related enquiries, please contact the course author.
-
-## Course website
-
-[Geospatial Analysis with R](https://dorleongarry-web.github.io/Spatial-analysis-with-R/)
-
-## Copyright and use
-
-Copyright © 2026 Garry Dorleon.
-
-The author's original teaching materials are not available for unrestricted redistribution.
-
-Third-party resources remain subject to their respective licences and attribution requirements.
+Update the title, author / institutional attribution, lesson content, resources, and licenses as appropriate before public release.
